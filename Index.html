@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Meal Finder</h1>
+    </header>
+
+    <main>
+        <div id="searchBar">
+            <input id="mealBox" type="text" placeholder="Meal name">
+            <input id="howMany" type="number" placeholder="How many results?">
+            <button onclick="connect()">Search</button>
+            <button onclick="showAll()">SHOW ALL</button>
+        </div>
+
+        <p id="message"></p>
+        <div id="showArea"></div>
+    </main>
+
+    <footer>
+        <p>Made by Fairuz | Data: TheMealDB</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
